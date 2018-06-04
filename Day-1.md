@@ -8,18 +8,10 @@ You want to call function B in A and C in B but a problem arises. Due to the way
 ***
 What I did: I initialized Function B before A but defined it after C.
 ***
+My Code:
 
-***
-`
-  #include <iostream>
-  #include <conio.h>
-  #include <fstream>
-  #include <windows.h>
-  using namespace std;
-
-
-  int goBack();
-  int exitThis(){
+       int goBack();        
+       int exitThis() {
 
        cout << "Do you wish to exit?" << endl;
        cout << "Type 1 for yes, 2 for no, or 3 to go back to main menu" << endl;
@@ -38,21 +30,21 @@ What I did: I initialized Function B before A but defined it after C.
 
 
 
-int message()
-{
-cout << "   <-------Main Menu:------->  " << endl;
-    Sleep(1000);
-    cout << "1. Enter Record" << endl;
-    Sleep(1000);
-    cout << "2. Read Record" << endl;
-    Sleep(1000);
-    cout << "3. Exit" << endl;
-    Sleep(1000);
-    cout << "Please Enter Option: " << endl;
-    char keyPressed1 = getch();
-    switch(keyPressed1)
-    {
-    case '1':
+       int message()
+       {
+        cout << "   <-------Main Menu:------->  " << endl;
+        Sleep(1000);
+        cout << "1. Enter Record" << endl;
+        Sleep(1000);
+       cout << "2. Read Record" << endl;
+        Sleep(1000);
+        cout << "3. Exit" << endl;
+        Sleep(1000);
+        cout << "Please Enter Option: " << endl;
+        char keyPressed1 = getch();
+        switch(keyPressed1)
+         {
+         case '1':
         cout << "Hello. You are about to enter a record." << endl;
 
         break;
@@ -68,7 +60,7 @@ cout << "   <-------Main Menu:------->  " << endl;
     }
 
 
-int main(){
+     int main(){
         cout << "Welcome to the Management System!" << endl;
     Sleep(1000);
     cout << " Presented to you by Ranger Ash" << endl;
@@ -76,21 +68,21 @@ int main(){
     cout << "      Summer 2018" << endl;
     Sleep(1000);
 
-message();
-
-}
-int goBack(){
-cout << "Do you want to go to the main menu?" << endl;
- cout << "Type 1 for yes, 2 for no" << endl;
-char maybeBack = getch();
-switch(maybeBack){
-case '1':
     message();
-case '2':
+
+     }
+     int goBack(){
+     cout << "Do you want to go to the main menu?" << endl;
+     cout << "Type 1 for yes, 2 for no" << endl;
+     char maybeBack = getch();
+     switch(maybeBack){
+     case '1':
+     message();
+     case '2':
     cout << "Ok.";
     break;
-}
-return 0;
-}
-
-`
+     }
+        return 0;
+          }
+          
+***
